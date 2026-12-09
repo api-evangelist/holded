@@ -72,7 +72,7 @@ Holded is a cloud-based all-in-one business management platform from Spain (now 
 
 Everything profiled for Holded is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/holded/](https://apis.io/providers/holded/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (61)
 
 - [Holded REST API](https://apis.io/apis/holded/rest-api/) — REST API for managing invoicing, contacts, products, accounting, projects, employees, and CRM records inside the Holded business management platform.…
 - [Holded Accounting API](https://apis.io/apis/holded/holded-accounting-api/) — The Accounting API from Holded — 1 operation(s) for accounting.
@@ -80,6 +80,61 @@ Everything profiled for Holded is published on APIs.io rather than in this repos
 - [Holded Invoicing API](https://apis.io/apis/holded/holded-invoicing-api/) — The Invoicing API from Holded — 15 operation(s) for invoicing.
 - [Holded Projects API](https://apis.io/apis/holded/holded-projects-api/) — The Projects API from Holded — 2 operation(s) for projects.
 - [Holded Team API](https://apis.io/apis/holded/holded-team-api/) — The Team API from Holded — 2 operation(s) for team.
+- [Holded Account API](https://apis.io/apis/holded/holded-account-api/) — Account information associated with the API token, and account user management — invite and list team members
+- [Holded Banking accounts API](https://apis.io/apis/holded/holded-banking-accounts-api/) — Banking account management within the Treasury product
+- [Holded Bookings API](https://apis.io/apis/holded/holded-bookings-api/) — Booking and reservation management
+- [Holded Business Plan API](https://apis.io/apis/holded/holded-business-plan-api/) — Business Plan goals — targets vs. actuals by accounting account and month
+- [Holded Contact API](https://apis.io/apis/holded/holded-contact-api/) — Contact management (clients, suppliers, leads)
+- [Holded Contact Group API](https://apis.io/apis/holded/holded-contact-group-api/) — Contact group management
+- [Holded Credit Notes API](https://apis.io/apis/holded/holded-credit-notes-api/) — Credit note management
+- [Holded Deals v2 API](https://apis.io/apis/holded/holded-deals-v2-api/) — Deals of the CRM, their stage and their status
+- [Holded Developers API](https://apis.io/apis/holded/holded-developers-api/) — Developer tools — API usage monitoring and token management
+- [Holded Documents API](https://apis.io/apis/holded/holded-documents-api/) — Cross-document operations (e.g. convert between document types)
+- [Holded Employee shifts API](https://apis.io/apis/holded/holded-employee-shifts-api/) — Published shift assignments for a single employee, exposed to third-party integrations
+- [Holded Employee Time Tracking API](https://apis.io/apis/holded/holded-employee-time-tracking-api/) — Employee time tracking, clock-in/out and pause management
+- [Holded Employees API](https://apis.io/apis/holded/holded-employees-api/) — Employee CRUD management
+- [Holded Estimates API](https://apis.io/apis/holded/holded-estimates-api/) — Estimate management
+- [Holded Events API](https://apis.io/apis/holded/holded-events-api/) — Calendar events management
+- [Holded Expenses Accounts API](https://apis.io/apis/holded/holded-expenses-accounts-api/) — Expense account management
+- [Holded Funnels API](https://apis.io/apis/holded/holded-funnels-api/) — CRM funnel and pipeline stage management
+- [Holded Funnels v2 API](https://apis.io/apis/holded/holded-funnels-v2-api/) — Funnels and stages of the CRM
+- [Holded Inbox API](https://apis.io/apis/holded/holded-inbox-api/) — Incoming document management (OCR, scan and verify)
+- [Holded Invoices API](https://apis.io/apis/holded/holded-invoices-api/) — Sales invoice management
+- [Holded Invoicing Forecast API](https://apis.io/apis/holded/holded-invoicing-forecast-api/) — Invoicing forecast management for cashflow planning linked to estimates and purchase orders
+- [Holded Leads API](https://apis.io/apis/holded/holded-leads-api/) — CRM lead tracking and lifecycle management
+- [Holded Numbering Series API](https://apis.io/apis/holded/holded-numbering-series-api/) — Document numbering series configuration
+- [Holded Partners API](https://apis.io/apis/holded/holded-partners-api/) — Partner actions and management
+- [Holded Payment API](https://apis.io/apis/holded/holded-payment-api/) — Payment management (create, update, delete, list)
+- [Holded Payment Methods API](https://apis.io/apis/holded/holded-payment-methods-api/) — Payment method configuration and management
+- [Holded Payslips API](https://apis.io/apis/holded/holded-payslips-api/) — Payslip (nómina) management — calculated payroll documents, not salary records
+- [Holded Price Lists API](https://apis.io/apis/holded/holded-price-lists-api/) — Product price list management
+- [Holded Production Orders API](https://apis.io/apis/holded/holded-production-orders-api/) — Production order and manufacturing pipeline management
+- [Holded Products API](https://apis.io/apis/holded/holded-products-api/) — Product management
+- [Holded Proformas API](https://apis.io/apis/holded/holded-proformas-api/) — Proforma invoice management
+- [Holded Project Time Tracking API](https://apis.io/apis/holded/holded-project-time-tracking-api/) — Time tracking entries for projects
+- [Holded Purchase Orders API](https://apis.io/apis/holded/holded-purchase-orders-api/) — Purchase order management
+- [Holded Purchase Receipts API](https://apis.io/apis/holded/holded-purchase-receipts-api/) — Purchase receipt management
+- [Holded Purchase Shipments API](https://apis.io/apis/holded/holded-purchase-shipments-api/) — Purchase shipment and receiving management
+- [Holded Purchases API](https://apis.io/apis/holded/holded-purchases-api/) — Purchase invoice management
+- [Holded Receipt Notes API](https://apis.io/apis/holded/holded-receipt-notes-api/) — Receipt note management
+- [Holded Recurring Invoices API](https://apis.io/apis/holded/holded-recurring-invoices-api/) — Recurring invoice management
+- [Holded Remittances API](https://apis.io/apis/holded/holded-remittances-api/) — Remittance management within the Treasury product
+- [Holded Salary records API](https://apis.io/apis/holded/holded-salary-records-api/) — Salary record management (non-payslip payroll documents)
+- [Holded Sales Channels API](https://apis.io/apis/holded/holded-sales-channels-api/) — Sales channel management
+- [Holded Sales Orders API](https://apis.io/apis/holded/holded-sales-orders-api/) — Sales order management
+- [Holded Sales Receipts API](https://apis.io/apis/holded/holded-sales-receipts-api/) — Sales receipt management
+- [Holded Services API](https://apis.io/apis/holded/holded-services-api/) — Service catalog management
+- [Holded Shift assignments API](https://apis.io/apis/holded/holded-shift-assignments-api/) — Shift assignment management — assigning employees to shifts on specific dates and listing existing assignments
+- [Holded Shift calendars API](https://apis.io/apis/holded/holded-shift-calendars-api/) — Shift calendar management — grouping of shifts and employees per workplace
+- [Holded Shift recurrencies API](https://apis.io/apis/holded/holded-shift-recurrencies-api/) — Shift recurrency management — the repeating pattern (work days, frequency, date range) behind a series of shift assignments
+- [Holded Shifts API](https://apis.io/apis/holded/holded-shifts-api/) — Shift (work schedule template) management
+- [Holded Tags API](https://apis.io/apis/holded/holded-tags-api/) — Tag management
+- [Holded Tasks API](https://apis.io/apis/holded/holded-tasks-api/) — Task management within projects
+- [Holded Tax API](https://apis.io/apis/holded/holded-tax-api/) — Tax configuration and compliance management
+- [Holded Time off API](https://apis.io/apis/holded/holded-time-off-api/) — Employee time off, absence, holiday, vacation and leave request management
+- [Holded Warehouses API](https://apis.io/apis/holded/holded-warehouses-api/) — Warehouse and stock management
+- [Holded Waybills API](https://apis.io/apis/holded/holded-waybills-api/) — Waybill and shipment management
+- [Holded Webhooks API](https://apis.io/apis/holded/holded-webhooks-api/) — Webhook subscription management
 
 ### Published properties
 
@@ -97,6 +152,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Holded Agentic Access](https://apis.io/agentic-access/holded/holded-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateProductRequest](https://apis.io/schemas/holded/holded-create-product-request/)
+- [EmployeeApiDto](https://apis.io/schemas/holded/holded-employee-api-dto/)
+- [LeadApiDto](https://apis.io/schemas/holded/holded-lead-api-dto/)
+- [RecurrencyDetailApiDto](https://apis.io/schemas/holded/holded-recurrency-detail-api-dto/)
+- [UpdateInboxApiRequest](https://apis.io/schemas/holded/holded-update-inbox-api-request/)
+- [UpdateProductRequest](https://apis.io/schemas/holded/holded-update-product-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Holded Context](https://apis.io/jsonld/holded/holded-context/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -108,6 +180,12 @@ Postman and Open Collection request collections.
 - [Holded REST Accounting Projects API](https://apis.io/collections/holded/open-holded-projects-api/)
 - [Holded REST Accounting Team API](https://apis.io/collections/holded/open-holded-team-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Holded API Rules](https://apis.io/rules/holded/holded-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -115,30 +193,47 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Holded Authentication](https://apis.io/security/holded/holded-authentication/)
 - [Holded Domain Security](https://apis.io/security/holded/holded-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Holded Plans Pricing](https://apis.io/plans/holded/holded-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Holded Rate Limits](https://apis.io/rate-limits/holded/holded-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.holded.com)
 - [Documentation](https://developers.holded.com)
+- [Getting started](https://www.holded.com/developers/getting-started)
+- [API reference](https://www.holded.com/developers/api-reference)
 - [Pricing](https://www.holded.com/pricing)
+- [Sign up](https://app.holded.com/signup?lang=en)
+- [Support](https://www.holded.com/support)
 - [Blog](https://www.holded.com/en/blog)
+- [Privacy policy](https://www.holded.com/privacy)
 - [GitHub](https://github.com/holdedhub)
 
 ## API Evangelist rating
 
-**Kin Score 27.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 28.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 47.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Contract quality | 53.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 43.3** — agent-ready (gated down from agent-native)
+**Agent readiness 43.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,7 +249,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -163,8 +258,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/holded/](https://apis.io/providers/holded/).
 
