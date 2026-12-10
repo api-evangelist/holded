@@ -140,6 +140,12 @@ Everything profiled for Holded is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Holded Webhooks](https://apis.io/asyncapis/holded/holded-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -152,16 +158,32 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Holded Agentic Access](https://apis.io/agentic-access/holded/holded-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (22)
 
 The data models the API reads and writes.
 
+- [AccountApiDto](https://apis.io/schemas/holded/holded-account-api-dto/)
+- [BulkApproveInvoicesRequest](https://apis.io/schemas/holded/holded-bulk-approve-invoices-request/)
+- [BulkDeleteInvoicesRequest](https://apis.io/schemas/holded/holded-bulk-delete-invoices-request/)
+- [ContactGroupApiDto](https://apis.io/schemas/holded/holded-contact-group-api-dto/)
 - [CreateProductRequest](https://apis.io/schemas/holded/holded-create-product-request/)
 - [EmployeeApiDto](https://apis.io/schemas/holded/holded-employee-api-dto/)
+- [EmployeeShiftDayApiDto](https://apis.io/schemas/holded/holded-employee-shift-day-api-dto/)
+- [EmployeeTimeApiDto](https://apis.io/schemas/holded/holded-employee-time-api-dto/)
+- [EventApiDto](https://apis.io/schemas/holded/holded-event-api-dto/)
+- [FunnelApiDto](https://apis.io/schemas/holded/holded-funnel-api-dto/)
 - [LeadApiDto](https://apis.io/schemas/holded/holded-lead-api-dto/)
+- [NextEmployeeShiftApiDto](https://apis.io/schemas/holded/holded-next-employee-shift-api-dto/)
+- [PaymentMethodApiDto](https://apis.io/schemas/holded/holded-payment-method-api-dto/)
+- [ProjectApiDto](https://apis.io/schemas/holded/holded-project-api-dto/)
+- [ProjectTimeApiDto](https://apis.io/schemas/holded/holded-project-time-api-dto/)
+- [ReceivedItemApiDto](https://apis.io/schemas/holded/holded-received-item-api-dto/)
 - [RecurrencyDetailApiDto](https://apis.io/schemas/holded/holded-recurrency-detail-api-dto/)
+- [ShiftSummaryApiDto](https://apis.io/schemas/holded/holded-shift-summary-api-dto/)
+- [TaskApiDto](https://apis.io/schemas/holded/holded-task-api-dto/)
 - [UpdateInboxApiRequest](https://apis.io/schemas/holded/holded-update-inbox-api-request/)
 - [UpdateProductRequest](https://apis.io/schemas/holded/holded-update-product-request/)
+- [UsageApiDto](https://apis.io/schemas/holded/holded-usage-api-dto/)
 
 #### JSON-LD (1)
 
